@@ -1137,11 +1137,11 @@ window.TOURNAMENTS["2026"] = {
     "group": null,
     "date": "2026-07-06",
     "timeET": "20:00",
-    "teamA": "Winner of Match 81",
+    "teamA": "United States",
     "teamB": "Belgium",
     "stadium": "Seattle Stadium (Lumen Field)",
     "city": "Seattle, WA",
-    "teamsConfirmed": false
+    "teamsConfirmed": true
   },
   {
     "number": 95,
