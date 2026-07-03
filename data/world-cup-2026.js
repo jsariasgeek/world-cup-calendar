@@ -1125,11 +1125,11 @@ window.TOURNAMENTS["2026"] = {
     "group": null,
     "date": "2026-07-06",
     "timeET": "15:00",
-    "teamA": "Winner of Match 83",
-    "teamB": "Winner of Match 84",
+    "teamA": "Portugal",
+    "teamB": "Spain",
     "stadium": "Dallas Stadium (AT&T Stadium)",
     "city": "Arlington, TX",
-    "teamsConfirmed": false
+    "teamsConfirmed": true
   },
   {
     "number": 94,
