@@ -4,10 +4,31 @@ Fetch the latest World Cup 2026 knockout stage results from Wikipedia and update
 
 ## Steps
 
-1. **Fetch current data** from Wikipedia:
-   - Fetch `https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage`
-   - Ask for: all knockout matches with match numbers, team names (real names where confirmed, placeholder where TBD), and whether the match result is final.
-   - Also fetch `https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_group_stage` for any group stage results needed to resolve "Winner Group X" / "Runner-up Group X" placeholders.
+1. **Fetch current data** from Wikipedia — use raw wikitext via `curl`, not the `WebFetch` tool.
+
+   `WebFetch` summarizes pages through an LLM pass and has given contradictory/hallucinated
+   answers for live score data (e.g. inventing match numbers, or claiming a played match had
+   no result). For scores and confirmed teams, always pull the source wikitext directly:
+
+   ```
+   curl -s "https://en.wikipedia.org/w/index.php?title=<PAGE>&action=raw" -o <scratchpad>/<page>.wiki
+   ```
+
+   Relevant pages (note: match results for the Round of 32 live on their own subpage, transcluded
+   into the main knockout page via `{{#lst:...}}`):
+   - `2026_FIFA_World_Cup_knockout_stage` — Round of 16 onward. Section headers like
+     `===Argentina vs Egypt===` reveal the real team names for a fixture as soon as both are
+     known, even before that match is played (its `{{football box}}` will have empty
+     `goals1=`/`goals2=` until kickoff happens).
+   - `2026_FIFA_World_Cup_round_of_32` — Round of 32 results. Each match is a
+     `{{#invoke:Football box|main ... score=... goals1=... goals2=...}}` block; a filled-in
+     `score=` (and non-empty goals, or `aet=yes`/`penaltyscore=`) means the match is final and
+     names the winner.
+   - `2026_FIFA_World_Cup_group_stage` — group standings, for resolving "Winner Group X" /
+     "Runner-up Group X" / "Best 3rd-Placed Team" placeholders.
+
+   Grep the downloaded wikitext for the team names or section headers you care about rather
+   than reading the whole file — these pages run 500-2000+ lines.
 
 2. **Read the current data file**: `data/world-cup-2026.js`
 
