@@ -1149,11 +1149,11 @@ window.TOURNAMENTS["2026"] = {
     "group": null,
     "date": "2026-07-07",
     "timeET": "12:00",
-    "teamA": "Winner of Match 86",
+    "teamA": "Argentina",
     "teamB": "Egypt",
     "stadium": "Atlanta Stadium (Mercedes-Benz Stadium)",
     "city": "Atlanta, GA",
-    "teamsConfirmed": false
+    "teamsConfirmed": true
   },
   {
     "number": 96,
@@ -1162,10 +1162,10 @@ window.TOURNAMENTS["2026"] = {
     "date": "2026-07-07",
     "timeET": "16:00",
     "teamA": "Switzerland",
-    "teamB": "Winner of Match 87",
+    "teamB": "Colombia",
     "stadium": "BC Place",
     "city": "Vancouver, Canada",
-    "teamsConfirmed": false
+    "teamsConfirmed": true
   },
   {
     "number": 97,
