@@ -1173,11 +1173,11 @@ window.TOURNAMENTS["2026"] = {
     "group": null,
     "date": "2026-07-09",
     "timeET": "16:00",
-    "teamA": "Winner of Match 89",
-    "teamB": "Winner of Match 90",
+    "teamA": "France",
+    "teamB": "Morocco",
     "stadium": "Boston Stadium (Gillette Stadium)",
     "city": "Foxborough, MA",
-    "teamsConfirmed": false
+    "teamsConfirmed": true
   },
   {
     "number": 98,
