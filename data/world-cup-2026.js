@@ -1197,11 +1197,11 @@ window.TOURNAMENTS["2026"] = {
     "group": null,
     "date": "2026-07-11",
     "timeET": "17:00",
-    "teamA": "Winner of Match 91",
-    "teamB": "Winner of Match 92",
+    "teamA": "Norway",
+    "teamB": "England",
     "stadium": "Miami Stadium (Hard Rock Stadium)",
     "city": "Miami Gardens, FL",
-    "teamsConfirmed": false
+    "teamsConfirmed": true
   },
   {
     "number": 100,
