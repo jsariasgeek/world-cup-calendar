@@ -1185,11 +1185,11 @@ window.TOURNAMENTS["2026"] = {
     "group": null,
     "date": "2026-07-10",
     "timeET": "15:00",
-    "teamA": "Winner of Match 93",
-    "teamB": "Winner of Match 94",
+    "teamA": "Spain",
+    "teamB": "Belgium",
     "stadium": "Los Angeles Stadium (SoFi Stadium)",
     "city": "Los Angeles, CA",
-    "teamsConfirmed": false
+    "teamsConfirmed": true
   },
   {
     "number": 99,
