@@ -1209,11 +1209,11 @@ window.TOURNAMENTS["2026"] = {
     "group": null,
     "date": "2026-07-11",
     "timeET": "21:00",
-    "teamA": "Winner of Match 95",
-    "teamB": "Winner of Match 96",
+    "teamA": "Argentina",
+    "teamB": "Switzerland",
     "stadium": "Kansas City Stadium (Arrowhead Stadium)",
     "city": "Kansas City, MO",
-    "teamsConfirmed": false
+    "teamsConfirmed": true
   },
   {
     "number": 101,
