@@ -1233,11 +1233,11 @@ window.TOURNAMENTS["2026"] = {
     "group": null,
     "date": "2026-07-15",
     "timeET": "15:00",
-    "teamA": "Winner of Match 99",
-    "teamB": "Winner of Match 100",
+    "teamA": "England",
+    "teamB": "Argentina",
     "stadium": "Atlanta Stadium (Mercedes-Benz Stadium)",
     "city": "Atlanta, GA",
-    "teamsConfirmed": false
+    "teamsConfirmed": true
   },
   {
     "number": 103,
