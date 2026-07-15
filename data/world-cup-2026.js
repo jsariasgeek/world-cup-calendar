@@ -1246,10 +1246,10 @@ window.TOURNAMENTS["2026"] = {
     "date": "2026-07-18",
     "timeET": "17:00",
     "teamA": "France",
-    "teamB": "Loser of Match 102",
+    "teamB": "England",
     "stadium": "Miami Stadium (Hard Rock Stadium)",
     "city": "Miami Gardens, FL",
-    "teamsConfirmed": false
+    "teamsConfirmed": true
   },
   {
     "number": 104,
@@ -1258,10 +1258,10 @@ window.TOURNAMENTS["2026"] = {
     "date": "2026-07-19",
     "timeET": "15:00",
     "teamA": "Spain",
-    "teamB": "Winner of Match 102",
+    "teamB": "Argentina",
     "stadium": "New York New Jersey Stadium (MetLife Stadium)",
     "city": "East Rutherford, NJ",
-    "teamsConfirmed": false
+    "teamsConfirmed": true
   }
 ],
 };
